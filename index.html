@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macbeth's Psychological Transformation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#timeline-section" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Macbeth's Psychological Transformation</h1>
+        <p class="subtitle">Ambition · Paranoia · Guilt · Moral Decay</p>
+    </header>
+
+    <nav id="legend" aria-label="Color legend">
+        <span class="legend-item ambition" role="img" aria-label="Green represents ambition">● Ambition</span>
+        <span class="legend-item guilt" role="img" aria-label="Red represents guilt">● Guilt</span>
+        <span class="legend-item paranoia" role="img" aria-label="Purple represents paranoia">● Paranoia</span>
+        <span class="legend-item decay" role="img" aria-label="Orange represents moral decay">● Moral Decay</span>
+    </nav>
+
+    <nav id="section-tabs" aria-label="Main sections">
+        <div class="section-tab-list" role="tablist">
+            <button class="section-tab active" role="tab" aria-selected="true" aria-controls="timeline-section" data-section="timeline-section">Timeline</button>
+            <button class="section-tab" role="tab" aria-selected="false" aria-controls="mindmap-section" data-section="mindmap-section">Thought Diagrams</button>
+            <button class="section-tab" role="tab" aria-selected="false" aria-controls="panels-section" data-section="panels-section">Descent Panels</button>
+            <button class="section-tab" role="tab" aria-selected="false" aria-controls="learning-section" data-section="learning-section">Discussion</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Timeline Section -->
+        <section id="timeline-section" class="tab-panel" role="tabpanel" aria-labelledby="timeline-heading">
+            <h2 id="timeline-heading">Emotional Timeline</h2>
+            <div id="timeline-chart">
+                <canvas id="timelineCanvas" role="img" aria-label="Line chart showing Macbeth's emotional intensities (ambition, guilt, paranoia, moral decay) across 13 key scenes from Act 1 through Act 5. Guilt peaks after Duncan's murder in Act 2, paranoia dominates Acts 3-4, and moral decay rises steadily to dominate Act 5."></canvas>
+            </div>
+            <div id="timeline-tooltip" class="tooltip hidden" role="tooltip" aria-live="polite"></div>
+        </section>
+
+        <!-- Mind Map Section -->
+        <section id="mindmap-section" class="tab-panel hidden-section" role="tabpanel" aria-labelledby="mindmap-heading">
+            <h2 id="mindmap-heading">Thought Diagrams</h2>
+            <p class="instruction">Click an act below to explore Macbeth's inner world</p>
+            <div id="act-selector" role="tablist" aria-label="Select act to view thought diagram">
+                <button class="act-btn" data-act="1" role="tab" aria-selected="false" aria-controls="mindmap-container">Act I</button>
+                <button class="act-btn" data-act="2" role="tab" aria-selected="false" aria-controls="mindmap-container">Act II</button>
+                <button class="act-btn" data-act="3" role="tab" aria-selected="false" aria-controls="mindmap-container">Act III</button>
+                <button class="act-btn" data-act="4" role="tab" aria-selected="false" aria-controls="mindmap-container">Act IV</button>
+                <button class="act-btn" data-act="5" role="tab" aria-selected="false" aria-controls="mindmap-container">Act V</button>
+            </div>
+            <div id="mindmap-container" role="tabpanel" aria-label="Mind map visualization for selected act">
+                <canvas id="mindmapCanvas" role="img" aria-label="Mind map showing Macbeth's psychological themes for the selected act"></canvas>
+            </div>
+        </section>
+
+        <!-- Sequential Panels -->
+        <section id="panels-section" class="tab-panel hidden-section" role="tabpanel" aria-labelledby="panels-heading">
+            <h2 id="panels-heading">The Descent: Sequential Panels</h2>
+            <div id="panels-container" role="list"></div>
+        </section>
+
+        <!-- Learning Outcomes -->
+        <section id="learning-section" class="tab-panel hidden-section" role="tabpanel" aria-labelledby="learning-heading">
+            <h2 id="learning-heading">Learning Outcomes &amp; Discussion</h2>
+            <div id="discussion-cards">
+                <div class="discussion-card" role="article">
+                    <h3>Ethics</h3>
+                    <p>At what point does Macbeth's ambition cross into immorality? Is the initial desire for power inherently wrong, or only its execution?</p>
+                </div>
+                <div class="discussion-card" role="article">
+                    <h3>Free Will</h3>
+                    <p>Do the witches' prophecies determine Macbeth's fate, or does he choose his path? How does Lady Macbeth's influence factor into his agency?</p>
+                </div>
+                <div class="discussion-card" role="article">
+                    <h3>Conscience</h3>
+                    <p>Track how Macbeth's conscience manifests—from the dagger hallucination to Banquo's ghost. Does his conscience weaken or does he simply learn to ignore it?</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>An interactive study of Shakespeare's <em>Macbeth</em> — psychological and ethical dimensions</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="timeline.js"></script>
+    <script src="mindmap.js"></script>
+    <script src="panels.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
